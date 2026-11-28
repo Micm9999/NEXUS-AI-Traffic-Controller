@@ -1,0 +1,36 @@
+# NEXUS Development Roadmap
+
+## Phase 1 — Foundation
+- [x] Publish the initial concept.
+- [x] Publish the project philosophy.
+- [ ] Define the core traffic regulation principles.
+- [ ] Establish the initial system architecture.
+
+## Phase 2 — Basic Architecture
+- [ ] Design a unified request interface.
+- [ ] Define routing rules.
+- [ ] Introduce request prioritization.
+- [ ] Establish configurable resource limits.
+- [ ] Design traffic monitoring and logging.
+
+## Phase 3 — Initial Prototype
+- [ ] Build a lightweight traffic controller.
+- [ ] Connect at least two independent AI services.
+- [ ] Test request routing and prioritization.
+- [ ] Measure resource usage and response efficiency.
+
+## Phase 4 — Open Development
+- [ ] Publish the initial implementation.
+- [ ] Invite independent developers to participate.
+- [ ] Collect feedback and improvement proposals.
+- [ ] Expand compatibility with AI systems.
+
+## Long-Term Vision
+
+Develop an open, lightweight, provider-independent coordination layer for AI systems and autonomous agents.
+
+NEXUS is an evolving open initiative. Its development priorities may change through experimentation and community participation.
+
+---
+
+**Build freely. Cooperate openly. Improve together.**
